@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime data
+captures/
+processed_images/
+processed_videos/
+test_result/
+video_test/
+history.json
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
